@@ -1,0 +1,35 @@
+Glassine Software Licence
+Copyright (c) 2026 Nadun Senanyaka (xiaoeden). All rights reserved.
+
+Glassine is free to use, but it is not open source. By installing or using it
+you agree to these terms.
+
+You may
+  - install and use Glassine free of charge, on as many of your own devices as
+    you like, at home or at work;
+  - share the link to its official download page.
+
+You may not, without written permission from the author
+  - copy, re-upload, sell, rent or bundle Glassine or any part of it;
+  - change it, or make other software from it;
+  - take it apart to get at its source code, except where the law gives you that
+    right whatever a licence says;
+  - use the Glassine name or logo for anything else, or remove these notices.
+
+Ownership
+  Glassine is licensed to you, not sold. The author keeps all rights to the
+  software, its design, its name and its logo.
+
+Parts made by others
+  Glassine contains software and typefaces by other people. Those stay under
+  their own licences, listed in THIRD-PARTY.txt, and nothing here limits the
+  rights those licences give you.
+
+Beta software, no warranty
+  This is an early version. It is provided "as is", without warranty of any
+  kind, express or implied. As far as the law allows, the author is not liable
+  for any damage or loss that comes from using it.
+
+Ending
+  This licence ends if you break its terms. You must then stop using Glassine
+  and delete your copies.
