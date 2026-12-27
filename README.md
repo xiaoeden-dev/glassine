@@ -6,9 +6,9 @@ Glass widgets for your Windows 11 desktop.
 
 ![Glassine's music card in four shapes: poster, wide, square and pill](images/cards.png)
 
-**[Download the latest version](https://github.com/xiaoeden-dev/glassine/releases/latest)** (Windows 11, 64-bit, about 2 MB)
+**[Download the latest version](https://github.com/xiaoeden-dev/glassine/releases/latest)** (Windows 11, 64-bit, about 3 MB)
 
-This is an early beta. It comes with the first widget, a music card, and more widgets are planned.
+This is an early beta. It comes with a music card and a weather card, and more widgets are planned.
 
 ## The music card
 
@@ -19,9 +19,17 @@ This is an early beta. It comes with the first widget, a music card, and more wi
 - Four shapes in any size, with your choice of monitor, colours, frost, corners and typeface.
 - Hides during full-screen games and films.
 
+## The weather card
+
+- The weather now, the next hours and the coming days, over a sky that matches the conditions outside.
+- Search for any town, or let Glassine find where you are. That works behind most VPNs too.
+- Four shapes in any size, with a sky photo or glass behind the words.
+- Icons that move slowly, with a switch to keep them still.
+- Keeps the last forecast while you are offline.
+
 ## Installing
 
-1. Download `Glassine-Setup-0.0.2-beta.exe` from the [latest release](https://github.com/xiaoeden-dev/glassine/releases/latest) and open it.
+1. Download `Glassine-Setup-0.0.3-beta.exe` from the [latest release](https://github.com/xiaoeden-dev/glassine/releases/latest) and open it.
 2. Windows may say "Windows protected your PC", because this beta is not signed yet. Choose
    **More info**, then **Run anyway**. Only do this for a file you downloaded from this page.
 3. Pick a folder and finish. It needs no administrator password.
@@ -32,7 +40,11 @@ Settings > Apps > Installed apps in Windows.
 ## Updating
 
 From 0.0.2 on, Glassine updates itself: open its settings, choose **Updates**, then **Update and
-restart**. Your settings stay. Version 0.0.1 cannot do this yet, so install 0.0.2 over it once.
+restart**. Your settings stay. Version 0.0.1 cannot do this yet, so install the latest
+version over it once.
+
+The Updates page shows what a new version brings before you download it. From 0.0.3 on, a small window
+also tells you when one is out. You can put it off, skip that version, or switch the window off.
 
 ## Good to know
 
@@ -41,6 +53,12 @@ restart**. Your settings stay. Version 0.0.1 cannot do this yet, so install 0.0.
 - A few times a day it asks this page on GitHub if there is a newer version. You can switch that off
   under Updates. Nothing is installed until you say so, and only updates signed by Glassine's maker
   are accepted.
+- Forecasts and the town search come from [Open-Meteo](https://open-meteo.com/), which gets the place you
+  picked and what you type in the search. "Find my place" is off until you turn it on. It asks Windows
+  and [GeoJS](https://www.geojs.io/), which goes by your internet address. The name of the nearest town
+  may come from [Photon](https://photon.komoot.io/), which gets the spot rounded to about a kilometre.
+- A VPN in your own time zone can still fool "Find my place" if your connection has no IPv6. Then pick
+  your town by hand.
 - In Firefox, music playing in a background tab is harder to recognise than in Chrome or Edge.
 - Found a problem? [Open an issue](https://github.com/xiaoeden-dev/glassine/issues) and say which player and browser you use.
 
