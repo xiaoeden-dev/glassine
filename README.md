@@ -8,7 +8,7 @@ Glass widgets for your Windows 11 desktop.
 
 **[Download the latest version](https://github.com/xiaoeden-dev/glassine/releases/latest)** (Windows 11, 64-bit, about 3 MB)
 
-This is an early beta. It comes with a music card and a weather card, and more widgets are planned.
+It comes with a music card and a weather card, and more widgets are planned.
 
 ## The music card
 
@@ -17,30 +17,41 @@ This is an early beta. It comes with a music card and a weather card, and more w
 - Play, pause, skip and jump to any point in the song.
 - Float it anywhere on the desktop, or let it slide up when you hover the taskbar.
 - Four shapes in any size, with your choice of monitor, colours, frost, corners and typeface.
-- Hides during full-screen games and films.
+- Stays away while nothing is playing, and hides during full-screen games and films.
 
 ## The weather card
 
 - The weather now, the next hours and the coming days, in colours that match the conditions outside.
-- Six looks to pick from: Glow, Horizon, Words, Dial, Blocks and Pixel.
+- Six looks to pick from: Glow, Horizon, Words, Dial, Blocks and Pixel. Each has options of its own.
+- Real glass that lets your desktop through, or solid colour.
 - Search for any town, or let Glassine find where you are. That works behind most VPNs too.
 - Four shapes in any size, by day and by night.
 - Slow, calm movement, with a switch to keep it still.
 - Keeps the last forecast while you are offline.
 
+## The app
+
+![The Glassine window with two screens and the cards on them](images/window.png)
+
+- The Desk shows all your screens as they stand. Drag a card there to move it.
+- Six styles change the colours of every card in one click.
+- You choose how much memory and processor time Glassine may use, and it keeps to that.
+- Your own shortcuts, and your whole setup saved in one file.
+- Minimise or close the window and it goes to the icon near the clock. The cards stay.
+
 ## Installing
 
-1. Download `Glassine-Setup-0.0.4-beta.exe` from the [latest release](https://github.com/xiaoeden-dev/glassine/releases/latest) and open it.
-2. Windows may say "Windows protected your PC", because this beta is not signed yet. Choose
+1. Download `Glassine-Setup-0.0.5.exe` from the [latest release](https://github.com/xiaoeden-dev/glassine/releases/latest) and open it.
+2. Windows may say "Windows protected your PC", because Glassine does not have a paid Windows certificate yet. Choose
    **More info**, then **Run anyway**. Only do this for a file you downloaded from this page.
 3. Pick a folder and finish. It needs no administrator password.
 
-Glassine's icon sits near the clock. Click it for the settings. To remove Glassine, use
+Glassine's icon sits near the clock. Click it to open the window. To remove Glassine, use
 Settings > Apps > Installed apps in Windows.
 
 ## Updating
 
-From 0.0.2 on, Glassine updates itself: open its settings, choose **Updates**, then **Update and
+From 0.0.2 on, Glassine updates itself: open its window, click the cog, choose **Updates**, then **Update and
 restart**. Your settings stay. Version 0.0.1 cannot do this yet, so install the latest
 version over it once.
 

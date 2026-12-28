@@ -25,9 +25,9 @@ Parts made by others
   their own licences, listed in THIRD-PARTY.txt, and nothing here limits the
   rights those licences give you.
 
-Beta software, no warranty
-  This is an early version. It is provided "as is", without warranty of any
-  kind, express or implied. As far as the law allows, the author is not liable
+No warranty
+  Glassine is provided "as is", without warranty of any kind, express or
+  implied. As far as the law allows, the author is not liable
   for any damage or loss that comes from using it.
 
 Ending
