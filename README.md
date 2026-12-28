@@ -76,10 +76,9 @@ also tells you when one is out. You can put it off, skip that version, or switch
 - A few times a day it asks this page on GitHub if there is a newer version. You can switch that off
   under Updates. Nothing is installed until you say so, and only updates signed by Glassine's maker
   are accepted.
-- Forecasts and the town search come from [Open-Meteo](https://open-meteo.com/), which gets the place you
-  picked and what you type in the search. "Find my place" is off until you turn it on. It asks Windows
-  and [GeoJS](https://www.geojs.io/), which goes by your internet address. The name of the nearest town
-  may come from [Photon](https://photon.komoot.io/), which gets the spot rounded to about a kilometre.
+- Weather by [AtmoWeather](https://atmoweather.com/). To get the forecast, the weather card sends the
+  place you picked and what you type in the search. "Find my place" is off until you turn it on. It uses
+  Windows and your internet address, and rounds the spot to about a kilometre to look up the nearest town.
 - A VPN in your own time zone can still fool "Find my place" if your connection has no IPv6. Then pick
   your town by hand.
 - In Firefox, music playing in a background tab is harder to recognise than in Chrome or Edge.
