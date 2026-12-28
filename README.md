@@ -19,6 +19,14 @@ It comes with a music card and a weather card, and more widgets are planned.
 - Four shapes in any size, with your choice of monitor, colours, frost, corners and typeface.
 - Stays away while nothing is playing, and hides during full-screen games and films.
 
+## The visualizer
+
+- Thick, grainy colours that move with the song. Bass, voices and high notes each move their own part.
+- Six styles: Fold, Silk, Neon, Comet, Moons and Ink.
+- Behind the song, as a glow around the card, or as a card of its own.
+- The album cover forms the gradient. Switch that off, and each style uses its own colours.
+- It is off until you turn it on, under **Music**, then **Visualizer**.
+
 ## The weather card
 
 - The weather now, the next hours and the coming days, in colours that match the conditions outside.
@@ -31,17 +39,18 @@ It comes with a music card and a weather card, and more widgets are planned.
 
 ## The app
 
-![The Glassine window with two screens and the cards on them](images/window.png)
+![The Glassine window with the music card, its visualizer and the options next to it](images/window.png)
 
-- The Desk shows all your screens as they stand. Drag a card there to move it.
-- Six styles change the colours of every card in one click.
-- You choose how much memory and processor time Glassine may use, and it keeps to that.
+- Pick Music, Pop-up or Weather, and see the card change as you change its options.
+- A small map shows all your screens as they stand. Drag a card there to move it.
+- Six ready-made glass styles for a quick start.
+- You choose how much memory and processor time Glassine may use. Over the limit, it slows down.
 - Your own shortcuts, and your whole setup saved in one file.
 - Minimise or close the window and it goes to the icon near the clock. The cards stay.
 
 ## Installing
 
-1. Download `Glassine-Setup-0.0.5.exe` from the [latest release](https://github.com/xiaoeden-dev/glassine/releases/latest) and open it.
+1. Download `Glassine-Setup-0.0.6.exe` from the [latest release](https://github.com/xiaoeden-dev/glassine/releases/latest) and open it.
 2. Windows may say "Windows protected your PC", because Glassine does not have a paid Windows certificate yet. Choose
    **More info**, then **Run anyway**. Only do this for a file you downloaded from this page.
 3. Pick a folder and finish. It needs no administrator password.
@@ -51,7 +60,7 @@ Settings > Apps > Installed apps in Windows.
 
 ## Updating
 
-From 0.0.2 on, Glassine updates itself: open its window, click the cog, choose **Updates**, then **Update and
+From 0.0.2 on, Glassine updates itself: open its window, click **Settings**, choose **Updates**, then **Update and
 restart**. Your settings stay. Version 0.0.1 cannot do this yet, so install the latest
 version over it once.
 
@@ -62,6 +71,8 @@ also tells you when one is out. You can put it off, skip that version, or switch
 
 - Glassine needs no account and does not send what you play anywhere. To tell music from videos,
   it reads the titles of your browser tabs on your own PC.
+- The visualizer listens only to the app that plays your music, on your own PC, and keeps nothing. With
+  YouTube Music that app is your browser, so sound from its other tabs counts too.
 - A few times a day it asks this page on GitHub if there is a newer version. You can switch that off
   under Updates. Nothing is installed until you say so, and only updates signed by Glassine's maker
   are accepted.
