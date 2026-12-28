@@ -87,7 +87,7 @@ also tells you when one is out. You can put it off, skip that version, or switch
 
 ## Licence
 
-Copyright © 2026 Nadun Senanyaka (xiaoeden). All rights reserved.
+Copyright © 2026 Nadun Senanayaka (xiaoeden). All rights reserved.
 
 Glassine is free to use, but it is not open source, so its source code is not here. You may not
 copy, change, re-upload or sell it. The full terms are in [LICENSE.txt](LICENSE.txt), and the

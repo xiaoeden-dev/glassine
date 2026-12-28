@@ -1,5 +1,5 @@
 Glassine Software Licence
-Copyright (c) 2026 Nadun Senanyaka (xiaoeden). All rights reserved.
+Copyright (c) 2026 Nadun Senanayaka (xiaoeden). All rights reserved.
 
 Glassine is free to use, but it is not open source. By installing or using it
 you agree to these terms.
