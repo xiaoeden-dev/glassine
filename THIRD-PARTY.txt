@@ -4,8 +4,6 @@
 - [Phosphor Icons](https://github.com/phosphor-icons/core), MIT
 - [Mona Sans](https://github.com/github/mona-sans), [Bricolage Grotesque](https://github.com/ateliertriay/bricolage)
   and [Fraunces](https://github.com/undercasetype/Fraunces), SIL Open Font License 1.1, packaged by Fontsource
-- Weather icons: [Meteocons](https://github.com/basmilius/meteocons) by Bas Milius, MIT. Glassine slows down their animation
-- Sky photos from Pexels and Unsplash, under their free licences
 - Weather by [Atmo](https://atmoweather.com/info), with data and place search from [Open-Meteo](https://open-meteo.com), CC BY 4.0
 - "Find my place" uses [GeoJS](https://www.geojs.io), and [Photon](https://photon.komoot.io) with data from OpenStreetMap contributors, ODbL
 
@@ -7953,34 +7951,6 @@ For: @phosphor-icons/core 2.1.1
 MIT License
 
 Copyright (c) 2023 Phosphor Icons
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-==============================================================================
-For: Meteocons
-
-Meteocons (the weather icons in icons/)
-https://github.com/basmilius/meteocons
-
-MIT License
-
-Copyright (c) 2020-present Bas Milius
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

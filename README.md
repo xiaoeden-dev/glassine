@@ -21,15 +21,16 @@ This is an early beta. It comes with a music card and a weather card, and more w
 
 ## The weather card
 
-- The weather now, the next hours and the coming days, over a sky that matches the conditions outside.
+- The weather now, the next hours and the coming days, in colours that match the conditions outside.
+- Six looks to pick from: Glow, Horizon, Words, Dial, Blocks and Pixel.
 - Search for any town, or let Glassine find where you are. That works behind most VPNs too.
-- Four shapes in any size, with a sky photo or glass behind the words.
-- Icons that move slowly, with a switch to keep them still.
+- Four shapes in any size, by day and by night.
+- Slow, calm movement, with a switch to keep it still.
 - Keeps the last forecast while you are offline.
 
 ## Installing
 
-1. Download `Glassine-Setup-0.0.3-beta.exe` from the [latest release](https://github.com/xiaoeden-dev/glassine/releases/latest) and open it.
+1. Download `Glassine-Setup-0.0.4-beta.exe` from the [latest release](https://github.com/xiaoeden-dev/glassine/releases/latest) and open it.
 2. Windows may say "Windows protected your PC", because this beta is not signed yet. Choose
    **More info**, then **Run anyway**. Only do this for a file you downloaded from this page.
 3. Pick a folder and finish. It needs no administrator password.
